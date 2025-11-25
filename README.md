@@ -1,1 +1,0 @@
-# Carpetas para trabajos git
